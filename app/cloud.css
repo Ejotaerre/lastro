@@ -1,0 +1,87 @@
+.lastro-cloud {
+  display: grid;
+  gap: 1rem;
+  min-width: 0;
+}
+.lastro-cloud > header,
+.lastro-cloud > header > div,
+.lastro-cloud-actions,
+.lastro-cloud form,
+.lastro-cloud-file,
+.lastro-cloud-list li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .65rem;
+}
+.lastro-cloud > header,
+.lastro-cloud-list li {
+  justify-content: space-between;
+}
+.lastro-cloud :is(h2, h3, h4, p, ul, dl, dd) {
+  margin: 0;
+}
+.lastro-cloud button {
+  border: 1px solid var(--line);
+  border-radius: .5rem;
+  padding: .5rem .7rem;
+  background: white;
+  color: var(--ink);
+  text-align: left;
+}
+.lastro-cloud button:hover:not(:disabled) {
+  border-color: var(--green);
+  color: var(--green);
+}
+.lastro-cloud form label {
+  display: grid;
+  gap: .3rem;
+}
+.lastro-cloud form input {
+  border: 1px solid var(--line);
+  border-radius: .45rem;
+  padding: .5rem;
+  width: min(15rem, 100%);
+}
+.lastro-cloud form button {
+  align-self: end;
+}
+.lastro-cloud-box,
+.lastro-cloud-preview,
+.lastro-cloud-notice {
+  display: grid;
+  min-width: 0;
+  gap: .6rem;
+  overflow-wrap: anywhere;
+  border: 1px solid var(--line);
+  border-radius: .55rem;
+  padding: .75rem;
+}
+.lastro-cloud-preview {
+  background: #f4f7f7;
+}
+.lastro-cloud-preview p {
+  white-space: pre-wrap;
+}
+.lastro-cloud-notice {
+  background: #edf7f4;
+}
+.lastro-cloud-list {
+  display: grid;
+  padding: 0;
+  gap: .4rem;
+}
+.lastro-cloud-check {
+  display: flex;
+  align-items: baseline;
+  gap: .45rem;
+}
+.lastro-cloud-versions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: .65rem;
+}
+.lastro-cloud-file {
+  border-bottom: 1px solid var(--line);
+  padding-bottom: .6rem;
+}

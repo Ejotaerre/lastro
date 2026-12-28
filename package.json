@@ -1,0 +1,40 @@
+{
+  "name": "lastro",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/assets.mjs && next dev -H 127.0.0.1",
+    "build": "node scripts/assets.mjs && next build",
+    "start": "next start -H 127.0.0.1",
+    "test": "node --test tests/*.test.mjs",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1197.0",
+    "@aws-sdk/s3-request-presigner": "^3.1197.0",
+    "@fontsource-variable/dm-sans": "^6.0.0",
+    "@fontsource-variable/source-serif-4": "^6.0.1",
+    "@neondatabase/auth": "^0.6.0-beta",
+    "@neondatabase/serverless": "^1.2.2",
+    "@tesseract.js-data/por": "^1.0.0",
+    "fflate": "^0.8.4",
+    "idb-keyval": "^6.3.0",
+    "lucide-react": "^1.96.0",
+    "next": "^16.5.3",
+    "pdfjs-dist": "^6.5.438",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tesseract.js": "^7.0.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.4",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "playwright-core": "^1.66.1",
+    "prettier": "^3.10.3",
+    "typescript": "^7.1.2"
+  }
+}

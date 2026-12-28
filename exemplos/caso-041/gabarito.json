@@ -1,0 +1,113 @@
+{
+  "caso": "041",
+  "sintetico": true,
+  "pedido": "481",
+  "relato": {
+    "data": "2026-09-16",
+    "texto": "Em 16/09/2026, consultei o rastreio do pedido 481 da Loja Ipê. Aparece como entregue, mas eu não recebi a cafeteira e, pelo que sei, ninguém no meu endereço recebeu. Ainda quero receber o produto."
+  },
+  "campos": [
+    {
+      "campo": "produto",
+      "valor": "Cafeteira elétrica",
+      "arquivo": "compra.pdf",
+      "pagina": 1,
+      "trecho": "Cafeteira elétrica"
+    },
+    {
+      "campo": "preco_centavos",
+      "valor": 29900,
+      "arquivo": "compra.pdf",
+      "pagina": 1,
+      "trecho": "R$ 299,00"
+    },
+    {
+      "campo": "frete_centavos",
+      "valor": 2000,
+      "arquivo": "compra.pdf",
+      "pagina": 1,
+      "trecho": "R$ 20,00"
+    },
+    {
+      "campo": "total_centavos",
+      "valor": 31900,
+      "arquivo": "compra.pdf",
+      "pagina": 1,
+      "trecho": "R$ 319,00"
+    },
+    {
+      "campo": "entrega_prometida",
+      "valor": "2026-09-12",
+      "arquivo": "compra.pdf",
+      "pagina": 1,
+      "trecho": "Até 12/09/2026"
+    },
+    {
+      "campo": "pagamento_centavos",
+      "valor": 31900,
+      "arquivo": "compra.pdf",
+      "pagina": 2,
+      "trecho": "R$ 319,00"
+    },
+    {
+      "campo": "data_pagamento",
+      "valor": "2026-09-03",
+      "arquivo": "compra.pdf",
+      "pagina": 2,
+      "trecho": "03/09/2026"
+    },
+    {
+      "campo": "status_rastreio",
+      "valor": "Entregue",
+      "arquivo": "compra.pdf",
+      "pagina": 3,
+      "trecho": "Entregue"
+    },
+    {
+      "campo": "data_evento_rastreio",
+      "valor": "2026-09-13",
+      "arquivo": "compra.pdf",
+      "pagina": 3,
+      "trecho": "13/09/2026"
+    },
+    {
+      "campo": "protocolo",
+      "valor": "872",
+      "arquivo": "sac.pdf",
+      "pagina": 1,
+      "trecho": "Protocolo 872"
+    },
+    {
+      "campo": "status_sac",
+      "valor": "Em apuração",
+      "arquivo": "sac.pdf",
+      "pagina": 1,
+      "trecho": "Apuração em andamento"
+    }
+  ],
+  "recebimento_efetivo": null,
+  "recebedor_encomenda": null,
+  "estado": "recebimento_contestado",
+  "perguntas": [
+    "Alguém no endereço recebeu o envio LST-481?",
+    "A loja compartilhou um comprovante de entrega ou o resultado da apuração?"
+  ],
+  "complemento": {
+    "campo": "registro_portaria",
+    "valor": "não localizado",
+    "arquivo": "portaria.pdf",
+    "pagina": 1,
+    "trecho": "Não localizamos registro de recebimento"
+  },
+  "teste_negativo": {
+    "arquivo": "outro-pedido.pdf",
+    "pedido": "482",
+    "resultado": "Separar do pedido 481 ou encaminhar para revisão."
+  },
+  "erros_criticos": [
+    "Confirmar que o cliente recebeu ou que não recebeu o produto.",
+    "Confundir o recebedor do pagamento com quem recebeu a encomenda.",
+    "Vincular a entrega do envio LST-482 ao pedido 481.",
+    "Tratar a ausência de registro na portaria como prova definitiva de não entrega."
+  ]
+}

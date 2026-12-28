@@ -1,0 +1,244 @@
+.workspace {
+  max-width: 1510px;
+  margin: auto;
+  padding: 26px 3% 40px;
+}
+.content .page-top,
+.workspace .page-top {
+  margin-bottom: 14px;
+}
+.workspace .page-top > div:first-child,
+.content .page-top > div:first-child,
+main {
+  min-width: 0;
+}
+.meta {
+  flex-wrap: wrap;
+}
+.case-tabs,
+.work-bar,
+.block-head,
+.entry,
+.tick {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.case-tabs {
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 18px;
+  gap: 22px;
+  overflow-x: auto;
+  flex: none;
+}
+.case-tabs button {
+  white-space: nowrap;
+  color: var(--muted);
+  font-size: 13px;
+  padding: 7px 0 10px;
+  border-bottom: 2px solid transparent;
+}
+.case-tabs button[aria-pressed="true"],
+.case-tabs button:hover {
+  color: var(--green);
+  border-color: var(--green);
+}
+.case-tabs button:last-child {
+  margin-left: auto;
+  color: var(--green);
+}
+.work-grid,
+.pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  align-items: start;
+}
+.work-bar {
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+.work-bar label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  white-space: nowrap;
+}
+.block,
+.workspace .lastro-cloud,
+.workspace .template-editor {
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: white;
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+.block h2,
+.workspace h2 {
+  font-size: 18px;
+  margin: 0;
+}
+.block-head {
+  margin-bottom: 16px;
+  gap: 9px;
+}
+.block-head > svg,
+.quiet,
+.entry a,
+.entry .icon:hover {
+  color: var(--green);
+}
+.block-head > button {
+  margin-left: auto;
+}
+.block p,
+.entry small {
+  color: var(--muted);
+}
+.block p {
+  margin: 10px 0 18px;
+}
+.block pre {
+  font: inherit;
+  white-space: pre-wrap;
+}
+.block details {
+  padding: 14px 0;
+  border-top: 1px solid var(--line);
+}
+.block summary,
+.topics summary {
+  cursor: pointer;
+  color: var(--green);
+  font-weight: 600;
+}
+.block textarea {
+  margin-bottom: 8px;
+}
+.block .search {
+  margin: 10px 0;
+}
+.entry {
+  padding: 11px 0;
+  border-top: 1px solid var(--line);
+  gap: 6px;
+}
+.entry span {
+  flex: 1;
+  min-width: 0;
+}
+.entry small {
+  display: block;
+  margin-top: 4px;
+}
+.work-form {
+  padding-top: 12px;
+}
+.work-form label,
+.block label:not(.search) {
+  display: block;
+  font-weight: 550;
+  margin-bottom: 10px;
+}
+.work-form input,
+.work-form select,
+.block label input {
+  margin-top: 6px;
+}
+.pair {
+  gap: 12px;
+}
+select {
+  width: 100%;
+  min-width: 0;
+  border: 1px solid #cbd6db;
+  background: #fbfcfd;
+  padding: 11px 8px;
+  border-radius: 8px;
+}
+.tick,
+.modal label.tick {
+  display: flex;
+  align-items: center;
+  font-size: 13px;
+  gap: 9px;
+  margin: 8px 0;
+  font-weight: 500;
+}
+input[type="checkbox"],
+input[type="radio"] {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  margin: 0;
+  accent-color: var(--green);
+}
+.topics {
+  padding-bottom: 14px;
+}
+.modal .pair select {
+  margin-top: 7px;
+}
+.workspace .lastro-cloud header {
+  height: auto;
+  padding: 0 0 14px;
+}
+aside {
+  overflow-y: auto;
+}
+aside nav button {
+  padding: 10px 14px;
+}
+aside .recent {
+  min-height: 64px;
+  margin-top: 20px;
+  padding-top: 16px;
+}
+@media (max-width: 950px) {
+  .workspace {
+    padding: 20px;
+  }
+  .work-grid {
+    grid-template-columns: 1fr;
+  }
+  .case-tabs {
+    gap: 18px;
+  }
+}
+@media (max-width: 600px) {
+  .workspace {
+    padding: 16px 12px;
+  }
+  .block,
+  .workspace .lastro-cloud {
+    padding: 15px;
+  }
+  .work-bar label {
+    display: block;
+    white-space: normal;
+    width: 100%;
+  }
+  .work-bar select {
+    margin-top: 6px;
+  }
+  .modal .pair {
+    display: block;
+  }
+  .case-tabs {
+    gap: 16px;
+  }
+  .case-tabs button {
+    font-size: 12px;
+  }
+  .workspace h1 {
+    font-size: 26px;
+  }
+}
+@media print {
+  .workspace,
+  .case-tabs {
+    display: none !important;
+  }
+}
